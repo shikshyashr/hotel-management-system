@@ -1,0 +1,6 @@
+Pizza,12.99
+Burger,5.99
+Pasta,8.49
+Salad,4.99
+Pizza,4.55
+Anda Curry,3.5
